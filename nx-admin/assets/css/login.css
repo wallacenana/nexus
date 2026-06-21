@@ -1,0 +1,92 @@
+.card {
+    width: min(390px, calc(100% - 32px));
+    background: var(--card-bg);
+    border: var(--line);
+    border-radius: 18px;
+    padding: 22px;
+    position: relative;
+    box-shadow: var(--shadow-card);
+}
+
+.topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.eyebrow {
+    font-size: var(--fs-xs);
+    color: var(--muted);
+    margin: 0 0 4px;
+}
+
+h1 {
+    font-size: var(--fs-lg);
+    line-height: 1.1;
+    margin: 0;
+    color: var(--text-strong);
+}
+
+.subtle {
+    margin: 6px 0 0;
+    color: var(--muted);
+}
+
+.theme-toggle {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 11px;
+    border: var(--line);
+    background: var(--toggle-bg);
+    color: var(--accent);
+    flex: 0 0 auto;
+}
+
+.theme-toggle svg {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+
+.field { margin-top: 12px; }
+label {
+    display: block;
+    margin: 0 0 8px;
+    color: var(--muted);
+    font-size: var(--fs-xs);
+}
+input, button {
+    width: 100%;
+    padding: 12px 13px;
+    border-radius: 12px;
+    border: var(--line);
+    background: var(--field-bg);
+    color: var(--text);
+    box-sizing: border-box;
+    font-size: var(--fs-base);
+}
+button {
+    margin-top: 14px;
+    background: var(--accent);
+    color: var(--button-text);
+    font-weight: 700;
+    border: 0;
+    cursor: pointer;
+}
+
+.error {
+    margin: 0 0 16px;
+    color: var(--error-text);
+}
+
+@media (max-width: 760px) {
+    .card { padding: 20px; }
+}

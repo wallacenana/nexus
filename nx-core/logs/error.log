@@ -1,0 +1,712 @@
+[14-Jun-2026 18:27:17 America/Sao_Paulo] PHP Warning:  Undefined variable $pagesUrl in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 428
+[14-Jun-2026 18:27:17 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Value of type null is not callable in C:\xampp\htdocs\nexus\nx-admin\pages.php:428
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\pages.php(530): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#2 C:\xampp\htdocs\nexus\nx-admin\pages.php(390): nexus_admin_shell(Array, Object(Closure))
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(218): require('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#5 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/dash/pages', 'GET')
+#6 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 428
+[14-Jun-2026 18:27:19 America/Sao_Paulo] PHP Warning:  Undefined variable $pagesUrl in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 428
+[14-Jun-2026 18:27:19 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Value of type null is not callable in C:\xampp\htdocs\nexus\nx-admin\pages.php:428
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\pages.php(530): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#2 C:\xampp\htdocs\nexus\nx-admin\pages.php(390): nexus_admin_shell(Array, Object(Closure))
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(218): require('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#5 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/dash/pages', 'GET')
+#6 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 428
+[14-Jun-2026 18:27:26 America/Sao_Paulo] PHP Warning:  Undefined variable $pagesUrl in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 428
+[14-Jun-2026 18:27:26 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Value of type null is not callable in C:\xampp\htdocs\nexus\nx-admin\pages.php:428
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\pages.php(530): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#2 C:\xampp\htdocs\nexus\nx-admin\pages.php(390): nexus_admin_shell(Array, Object(Closure))
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#5 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#6 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 428
+[14-Jun-2026 19:35:22 America/Sao_Paulo] PHP Warning:  Undefined variable $pagesUrl in C:\xampp\htdocs\nexus\nx-admin\views\pages\parts\actions.php on line 1
+[14-Jun-2026 19:35:22 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Value of type null is not callable in C:\xampp\htdocs\nexus\nx-admin\views\pages\parts\actions.php:1
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php(23): require()
+#1 C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php(29): Nexus\Core\Endpoints::{closure}('actions')
+#2 C:\xampp\htdocs\nexus\nx-admin\pages.php(332): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#5 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#7 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#8 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\views\pages\parts\actions.php on line 1
+[14-Jun-2026 19:35:42 America/Sao_Paulo] PHP Warning:  Undefined variable $pagesUrl in C:\xampp\htdocs\nexus\nx-admin\views\pages\parts\actions.php on line 1
+[14-Jun-2026 19:35:42 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Value of type null is not callable in C:\xampp\htdocs\nexus\nx-admin\views\pages\parts\actions.php:1
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php(23): require()
+#1 C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php(29): Nexus\Core\Endpoints::{closure}('actions')
+#2 C:\xampp\htdocs\nexus\nx-admin\pages.php(332): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#5 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#7 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#8 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\views\pages\parts\actions.php on line 1
+[14-Jun-2026 20:17:51 America/Sao_Paulo] PHP Warning:  require(C:\xampp\htdocs\nexus\nx-admin/views/pages/parts/title.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php on line 34
+[14-Jun-2026 20:17:51 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus\nx-admin/views/pages/parts/title.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php:34
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php(40): Nexus\Core\Endpoints::{closure}('title')
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(332): require('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#4 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#6 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#7 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php on line 34
+[14-Jun-2026 20:18:02 America/Sao_Paulo] PHP Warning:  require(C:\xampp\htdocs\nexus\nx-admin\views\pages\parts\title.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php on line 34
+[14-Jun-2026 20:18:02 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus\nx-admin/views/pages/parts/title.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php:34
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php(40): Nexus\Core\Endpoints::{closure}('title')
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(332): require('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#4 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#6 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#7 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php on line 34
+[14-Jun-2026 20:19:01 America/Sao_Paulo] PHP Warning:  require(C:\xampp\htdocs\nexus\nx-admin/views/pages/parts/title.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php on line 34
+[14-Jun-2026 20:19:01 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus\nx-admin/views/pages/parts/title.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php:34
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php(40): Nexus\Core\Endpoints::{closure}('title')
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(332): require('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#4 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#6 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#7 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php on line 34
+[14-Jun-2026 21:00:26 America/Sao_Paulo] PHP Warning:  require(C:\xampp\htdocs\nexus\nx-admin/views/pages/parts/title.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php on line 34
+[14-Jun-2026 21:00:26 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus\nx-admin/views/pages/parts/title.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php:34
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php(40): Nexus\Core\Endpoints::{closure}('title')
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(332): require('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#4 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#6 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#7 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php on line 34
+[14-Jun-2026 21:03:07 America/Sao_Paulo] PHP Warning:  require(C:\xampp\htdocs\nexus\nx-admin/views/pages/page.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[14-Jun-2026 21:03:07 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus\nx-admin/views/pages/page.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\pages.php:332
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[14-Jun-2026 21:04:19 America/Sao_Paulo] PHP Warning:  require(C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[14-Jun-2026 21:04:19 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus\nx-admin/views/pages/page.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\pages.php:332
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[14-Jun-2026 21:04:31 America/Sao_Paulo] PHP Warning:  require(C:\xampp\htdocs\nexus\nx-admin/views/pages/page.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[14-Jun-2026 21:04:31 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus\nx-admin/views/pages/page.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\pages.php:332
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[14-Jun-2026 21:05:30 America/Sao_Paulo] PHP Warning:  require(C:\xampp\htdocs\nexus\nx-admin\views\pages\page.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[14-Jun-2026 21:05:30 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus\nx-admin/views/pages/page.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\pages.php:332
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[14-Jun-2026 21:14:34 America/Sao_Paulo] PHP Warning:  require(C:\xampp\htdocs\nexus\nx-admin/views/pages/page.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[14-Jun-2026 21:14:34 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus\nx-admin/views/pages/page.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\pages.php:332
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(318): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 332
+[15-Jun-2026 08:34:36 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "NX_Header" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:414
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(398): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 414
+[15-Jun-2026 08:36:55 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Admin\Componentes\NX_Header" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:415
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(399): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 415
+[15-Jun-2026 08:37:33 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Admin\Componentes\NX_Header" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:415
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(399): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 415
+[15-Jun-2026 08:39:59 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Admin\Componentes\NX_Header" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:415
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(399): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 415
+[15-Jun-2026 08:50:28 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Core\Icons" not found in C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php:6
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(115): nexus_admin_icon('search')
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(460): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php on line 6
+[15-Jun-2026 08:51:11 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Core\Icons" not found in C:\xampp\htdocs\nexus\nx-core\functions.php:317
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(193): theme_toggle_button('/nexus/page?typ...')
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(460): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-core\functions.php on line 317
+[15-Jun-2026 08:54:29 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "NX_Table" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:476
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(462): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 476
+[15-Jun-2026 08:55:31 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Core\Components\Table" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:476
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(462): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 476
+[15-Jun-2026 08:55:50 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Core\Components\Table" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:476
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(462): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 476
+[15-Jun-2026 08:55:51 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Core\Components\Table" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:476
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(462): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 476
+[15-Jun-2026 09:03:26 America/Sao_Paulo] PHP Warning:  require_once(C:\xampp\htdocs\nexus/nx-admin/componentes/table.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\bootstrap.php on line 10
+[15-Jun-2026 09:03:26 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus/nx-admin/componentes/table.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\bootstrap.php:10
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\pages.php(7): require_once()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#3 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#4 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\bootstrap.php on line 10
+[15-Jun-2026 09:03:28 America/Sao_Paulo] PHP Warning:  require_once(C:\xampp\htdocs\nexus/nx-admin/componentes/table.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\bootstrap.php on line 10
+[15-Jun-2026 09:03:28 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus/nx-admin/componentes/table.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\bootstrap.php:10
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\pages.php(7): require_once()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#3 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#4 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\bootstrap.php on line 10
+[15-Jun-2026 09:03:49 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "NX_Table" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:474
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(460): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 474
+[15-Jun-2026 09:04:09 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "NX_Table" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:474
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(460): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 474
+[15-Jun-2026 09:04:35 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Admin\Componentes\Table" not found in C:\xampp\htdocs\nexus\nx-admin\pages.php:474
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(460): nexus_admin_shell(Array, Object(Closure))
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 474
+[15-Jun-2026 09:31:46 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Core\Components\Folders" not found in C:\xampp\htdocs\nexus\nx-core\Components\Table.php:539
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(377): Nexus\Core\Components\Table::foldersTabs()
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(92): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(30): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(415): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(398): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 539
+[15-Jun-2026 09:39:00 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Core\Components\Folders" not found in C:\xampp\htdocs\nexus\nx-core\Components\Table.php:553
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(390): Nexus\Core\Components\Table::foldersTabs()
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(92): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(30): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(410): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(393): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 553
+[15-Jun-2026 09:39:01 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Nexus\Core\Components\Folders" not found in C:\xampp\htdocs\nexus\nx-core\Components\Table.php:553
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(390): Nexus\Core\Components\Table::foldersTabs()
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(92): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(30): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(410): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(393): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 553
+[15-Jun-2026 10:40:27 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:40:34 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:40:41 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:40:53 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:40:57 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:47:53 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:47:54 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:48:23 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:48:24 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:48:29 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:48:37 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:48:38 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:50:41 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:50:42 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:51:07 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 10:51:18 America/Sao_Paulo] PHP Fatal error:  Uncaught TypeError: Nexus\Core\Endpoints::{closure}(): Argument #2 ($query) must be of type array, null given, called in C:\xampp\htdocs\nexus\nx-core\Components\Table.php on line 415 and defined in C:\xampp\htdocs\nexus\nx-admin\pages.php:45
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(415): Nexus\Core\Endpoints::{closure}('1', NULL, true)
+#1 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(94): Nexus\Core\Components\Table::renderSidebar('pages', Array, Array)
+#2 C:\xampp\htdocs\nexus\nx-core\Components\Table.php(33): Nexus\Core\Components\Table::renderContent('pages', Array, Array, Array, true)
+#3 C:\xampp\htdocs\nexus\nx-admin\pages.php(419): Nexus\Core\Components\Table::render(Array)
+#4 C:\xampp\htdocs\nexus\nx-admin\componentes\sidebar.php(74): Nexus\Core\Endpoints::{closure}(Array)
+#5 C:\xampp\htdocs\nexus\nx-admin\pages.php(402): nexus_admin_shell(Array, Object(Closure))
+#6 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#8 C:\xampp\htdocs\nexus\index.php(10): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#9 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 45
+[15-Jun-2026 13:47:27 America/Sao_Paulo] PHP Warning:  require_once(C:\xampp\htdocs\nexus/nx-core/bootstrap.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\bootstrap.php on line 7
+[15-Jun-2026 13:47:27 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus/nx-core/bootstrap.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\bootstrap.php:7
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\pages.php(7): require_once()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#3 C:\xampp\htdocs\nexus\index.php(27): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#4 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\bootstrap.php on line 7
+[15-Jun-2026 13:48:25 America/Sao_Paulo] PHP Warning:  require_once(C:\xampp\htdocs\nexus\nx-admin\bootstrap.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 7
+[15-Jun-2026 13:48:25 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\nexus/nx-admin/bootstrap.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\nexus\nx-admin\pages.php:7
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(30): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 7
+[15-Jun-2026 13:50:20 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function Nexus\Admin\nexus_admin_icon() in C:\xampp\htdocs\nexus\nx-admin\pages.php:295
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(30): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 295
+[15-Jun-2026 13:52:26 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_icon() in C:\xampp\htdocs\nexus\nx-admin\pages.php:294
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(30): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 294
+[15-Jun-2026 13:53:13 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_icon() in C:\xampp\htdocs\nexus\nx-admin\pages.php:295
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(30): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 295
+[15-Jun-2026 14:14:43 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_icon() in C:\xampp\htdocs\nexus\nx-admin\pages.php:306
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(36): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 306
+[15-Jun-2026 14:25:25 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_layout() in C:\xampp\htdocs\nexus\nx-admin\pages.php:311
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(37): Nexus\Core\Endpoints::dispatch('/page/edit/2', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 311
+[15-Jun-2026 14:25:31 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_layout() in C:\xampp\htdocs\nexus\nx-admin\pages.php:453
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(37): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 453
+[15-Jun-2026 14:25:32 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_layout() in C:\xampp\htdocs\nexus\nx-admin\index.php:66
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(249): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(37): Nexus\Core\Endpoints::dispatch('/dash', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\index.php on line 66
+[15-Jun-2026 14:26:53 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_layout() in C:\xampp\htdocs\nexus\nx-admin\index.php:66
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(249): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(38): Nexus\Core\Endpoints::dispatch('/dash', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\index.php on line 66
+[15-Jun-2026 14:26:54 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_layout() in C:\xampp\htdocs\nexus\nx-admin\index.php:66
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(249): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(38): Nexus\Core\Endpoints::dispatch('/dash', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\index.php on line 66
+[15-Jun-2026 14:31:58 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_icon() in C:\xampp\htdocs\nexus\nx-admin\pages.php:306
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(38): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 306
+[15-Jun-2026 14:33:29 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_icon() in C:\xampp\htdocs\nexus\nx-admin\pages.php:306
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(37): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 306
+[15-Jun-2026 14:33:35 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function nexus_admin_icon() in C:\xampp\htdocs\nexus\nx-admin\pages.php:306
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require()
+#1 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#2 C:\xampp\htdocs\nexus\index.php(37): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#3 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 306
+[15-Jun-2026 14:52:43 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Object of class Closure could not be converted to string in C:\xampp\htdocs\nexus\nx-admin\pages.php:553
+Stack trace:
+#0 C:\xampp\htdocs\nexus\nx-admin\pages.php(355): Nexus\Admin\Pages::renderList(Array)
+#1 C:\xampp\htdocs\nexus\nx-admin\pages.php(564): Nexus\Admin\Pages::render()
+#2 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(202): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\nexus\nx-core\Endpoints.php(360): Nexus\Core\Endpoints::Nexus\Core\{closure}()
+#4 C:\xampp\htdocs\nexus\index.php(78): Nexus\Core\Endpoints::dispatch('/page', 'GET')
+#5 {main}
+  thrown in C:\xampp\htdocs\nexus\nx-admin\pages.php on line 553
+[15-Jun-2026 19:41:30 America/Sao_Paulo] [2026-06-15T19:41:30-03:00] [ERROR] Class "Nexus\Admin\Header" not found {"type":"Error","file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":632,"trace":"#0 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(101): Nexus\\Admin\\Pages::Nexus\\Admin\\{closure}()\n#1 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(21): Nexus\\Core\\Components\\Screen::renderSlot(Object(Closure))\n#2 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(630): Nexus\\Core\\Components\\Screen::render(Array)\n#3 C:\\xampp\\htdocs\\nexus\\nx-admin\\Layout.php(62): Nexus\\Admin\\Pages::Nexus\\Admin\\{closure}(Array)\n#4 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(612): Nexus\\Admin\\Componentes\\Layout::render(Array, Object(Closure))\n#5 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(358): Nexus\\Admin\\Pages::renderList(Array)\n#6 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(643): Nexus\\Admin\\Pages::render()\n#7 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(202): require('C:\\\\xampp\\\\htdocs...')\n#8 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(360): Nexus\\Core\\Endpoints::Nexus\\Core\\{closure}()\n#9 C:\\xampp\\htdocs\\nexus\\index.php(79): Nexus\\Core\\Endpoints::dispatch('/page', 'GET')\n#10 {main}"}
+[15-Jun-2026 19:42:20 America/Sao_Paulo] [2026-06-15T19:42:20-03:00] [ERROR] Class "Nexus\Admin\Header" not found {"type":"Error","file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":632,"trace":"#0 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(101): Nexus\\Admin\\Pages::Nexus\\Admin\\{closure}()\n#1 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(21): Nexus\\Core\\Components\\Screen::renderSlot(Object(Closure))\n#2 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(630): Nexus\\Core\\Components\\Screen::render(Array)\n#3 C:\\xampp\\htdocs\\nexus\\nx-admin\\Layout.php(62): Nexus\\Admin\\Pages::Nexus\\Admin\\{closure}(Array)\n#4 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(612): Nexus\\Admin\\Componentes\\Layout::render(Array, Object(Closure))\n#5 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(358): Nexus\\Admin\\Pages::renderList(Array)\n#6 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(643): Nexus\\Admin\\Pages::render()\n#7 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(202): require('C:\\\\xampp\\\\htdocs...')\n#8 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(360): Nexus\\Core\\Endpoints::Nexus\\Core\\{closure}()\n#9 C:\\xampp\\htdocs\\nexus\\index.php(79): Nexus\\Core\\Endpoints::dispatch('/page', 'GET')\n#10 {main}"}
+[15-Jun-2026 20:16:02 America/Sao_Paulo] [2026-06-15T20:16:02-03:00] [WARNING] Undefined variable $displayName {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":587}
+[15-Jun-2026 20:40:02 America/Sao_Paulo] [2026-06-15T20:40:02-03:00] [ERROR] Class "Nexus\Core\Components\Editor" not found {"type":"Error","file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":441,"trace":"#0 C:\\xampp\\htdocs\\nexus\\nx-admin\\Layout.php(62): Nexus\\Admin\\Pages::Nexus\\Admin\\{closure}(Array)\n#1 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(415): Nexus\\Admin\\Componentes\\Layout::render(Array, Object(Closure))\n#2 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(358): Nexus\\Admin\\Pages::renderEditor(Array)\n#3 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(538): Nexus\\Admin\\Pages::render()\n#4 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(202): require('C:\\\\xampp\\\\htdocs...')\n#5 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(360): Nexus\\Core\\Endpoints::Nexus\\Core\\{closure}()\n#6 C:\\xampp\\htdocs\\nexus\\index.php(79): Nexus\\Core\\Endpoints::dispatch('/page/edit/7', 'GET')\n#7 {main}"}
+[15-Jun-2026 20:43:52 America/Sao_Paulo] [2026-06-15T20:43:52-03:00] [WARNING] Undefined variable $pageOptions {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":449}
+[15-Jun-2026 20:48:08 America/Sao_Paulo] [2026-06-15T20:48:08-03:00] [WARNING] Undefined variable $pageOptions {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":449}
+[15-Jun-2026 21:03:30 America/Sao_Paulo] [2026-06-15T21:03:30-03:00] [WARNING] Undefined array key "content_mode" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":143}
+[15-Jun-2026 22:24:28 America/Sao_Paulo] [2026-06-15T22:24:28-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":102}
+[15-Jun-2026 22:24:28 America/Sao_Paulo] [2026-06-15T22:24:28-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":103}
+[15-Jun-2026 22:24:28 America/Sao_Paulo] [2026-06-15T22:24:28-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":112}
+[15-Jun-2026 22:41:22 America/Sao_Paulo] [2026-06-15T22:41:22-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":96}
+[15-Jun-2026 22:41:22 America/Sao_Paulo] [2026-06-15T22:41:22-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":97}
+[15-Jun-2026 22:41:22 America/Sao_Paulo] [2026-06-15T22:41:22-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":106}
+[15-Jun-2026 22:43:58 America/Sao_Paulo] [2026-06-15T22:43:58-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":96}
+[15-Jun-2026 22:43:58 America/Sao_Paulo] [2026-06-15T22:43:58-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":97}
+[15-Jun-2026 22:43:58 America/Sao_Paulo] [2026-06-15T22:43:58-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":106}
+[15-Jun-2026 22:46:41 America/Sao_Paulo] [2026-06-15T22:46:41-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":96}
+[15-Jun-2026 22:46:41 America/Sao_Paulo] [2026-06-15T22:46:41-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":97}
+[15-Jun-2026 22:46:41 America/Sao_Paulo] [2026-06-15T22:46:41-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":106}
+[15-Jun-2026 22:49:17 America/Sao_Paulo] [2026-06-15T22:49:17-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":96}
+[15-Jun-2026 22:49:17 America/Sao_Paulo] [2026-06-15T22:49:17-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":97}
+[15-Jun-2026 22:49:17 America/Sao_Paulo] [2026-06-15T22:49:17-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":106}
+[15-Jun-2026 22:51:46 America/Sao_Paulo] [2026-06-15T22:51:46-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":96}
+[15-Jun-2026 22:51:46 America/Sao_Paulo] [2026-06-15T22:51:46-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":97}
+[15-Jun-2026 22:51:46 America/Sao_Paulo] [2026-06-15T22:51:46-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":106}
+[15-Jun-2026 22:54:28 America/Sao_Paulo] [2026-06-15T22:54:28-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":96}
+[15-Jun-2026 22:54:28 America/Sao_Paulo] [2026-06-15T22:54:28-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":97}
+[15-Jun-2026 22:54:28 America/Sao_Paulo] [2026-06-15T22:54:28-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":106}
+[15-Jun-2026 22:57:22 America/Sao_Paulo] [2026-06-15T22:57:22-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":96}
+[15-Jun-2026 22:57:22 America/Sao_Paulo] [2026-06-15T22:57:22-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":97}
+[15-Jun-2026 22:57:22 America/Sao_Paulo] [2026-06-15T22:57:22-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":106}
+[15-Jun-2026 22:59:39 America/Sao_Paulo] [2026-06-15T22:59:39-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":96}
+[15-Jun-2026 22:59:39 America/Sao_Paulo] [2026-06-15T22:59:39-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":97}
+[15-Jun-2026 22:59:39 America/Sao_Paulo] [2026-06-15T22:59:39-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":106}
+[15-Jun-2026 23:15:58 America/Sao_Paulo] [2026-06-15T23:15:58-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":96}
+[15-Jun-2026 23:15:58 America/Sao_Paulo] [2026-06-15T23:15:58-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":97}
+[15-Jun-2026 23:15:58 America/Sao_Paulo] [2026-06-15T23:15:58-03:00] [WARNING] Undefined variable $contentMode {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php","line":106}
+[16-Jun-2026 17:33:41 America/Sao_Paulo] [2026-06-16T17:33:41-03:00] [WARNING] Undefined array key "discussion_status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":142}
+[16-Jun-2026 17:33:41 America/Sao_Paulo] [2026-06-16T17:33:41-03:00] [WARNING] Undefined array key "status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":143}
+[16-Jun-2026 17:33:41 America/Sao_Paulo] [2026-06-16T17:33:41-03:00] [WARNING] Undefined array key "page_layout" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":145}
+[16-Jun-2026 17:33:52 America/Sao_Paulo] [2026-06-16T17:33:52-03:00] [WARNING] Undefined array key "discussion_status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":142}
+[16-Jun-2026 17:33:52 America/Sao_Paulo] [2026-06-16T17:33:52-03:00] [WARNING] Undefined array key "status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":143}
+[16-Jun-2026 17:33:52 America/Sao_Paulo] [2026-06-16T17:33:52-03:00] [WARNING] Undefined array key "page_layout" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":145}
+[16-Jun-2026 17:33:53 America/Sao_Paulo] [2026-06-16T17:33:53-03:00] [WARNING] Undefined array key "discussion_status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":142}
+[16-Jun-2026 17:33:53 America/Sao_Paulo] [2026-06-16T17:33:53-03:00] [WARNING] Undefined array key "status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":143}
+[16-Jun-2026 17:33:53 America/Sao_Paulo] [2026-06-16T17:33:53-03:00] [WARNING] Undefined array key "page_layout" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":145}
+[16-Jun-2026 17:34:10 America/Sao_Paulo] [2026-06-16T17:34:10-03:00] [WARNING] Undefined array key "discussion_status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":142}
+[16-Jun-2026 17:34:10 America/Sao_Paulo] [2026-06-16T17:34:10-03:00] [WARNING] Undefined array key "status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":143}
+[16-Jun-2026 17:34:10 America/Sao_Paulo] [2026-06-16T17:34:10-03:00] [WARNING] Undefined array key "page_layout" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":145}
+[16-Jun-2026 17:34:16 America/Sao_Paulo] [2026-06-16T17:34:16-03:00] [WARNING] Undefined array key "discussion_status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":142}
+[16-Jun-2026 17:34:16 America/Sao_Paulo] [2026-06-16T17:34:16-03:00] [WARNING] Undefined array key "status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":143}
+[16-Jun-2026 17:34:16 America/Sao_Paulo] [2026-06-16T17:34:16-03:00] [WARNING] Undefined array key "page_layout" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":145}
+[16-Jun-2026 17:34:18 America/Sao_Paulo] [2026-06-16T17:34:18-03:00] [WARNING] Undefined array key "discussion_status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":142}
+[16-Jun-2026 17:34:18 America/Sao_Paulo] [2026-06-16T17:34:18-03:00] [WARNING] Undefined array key "status" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":143}
+[16-Jun-2026 17:34:18 America/Sao_Paulo] [2026-06-16T17:34:18-03:00] [WARNING] Undefined array key "page_layout" {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php","line":145}
+[19-Jun-2026 14:56:40 America/Sao_Paulo] [2026-06-19T14:56:40-03:00] [ERROR] Class "Nexus\Core\Components\Builder\Widgets\Prepare" not found {"type":"Error","file":"C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Div.php","line":238,"trace":"#0 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Registry.php(87): Nexus\\Core\\Components\\Builder\\Widgets\\Div::prepare(Array)\n#1 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder.php(341): Nexus\\Core\\Components\\Builder\\Widgets\\Registry::normalize(Array)\n#2 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder.php(70): Nexus\\Core\\Components\\Builder::normalizeBlock(Array)\n#3 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor\\sidebar.php(78): Nexus\\Core\\Components\\Builder::document('{\\n    \"version\"...', 'Nova pagina', Array)\n#4 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php(131): Nexus\\Admin\\Componentes\\Editor\\Sidebar::render(Array)\n#5 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(101): Nexus\\Admin\\Componentes\\Editor::Nexus\\Admin\\Componentes\\{closure}()\n#6 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(28): Nexus\\Core\\Components\\Screen::renderSlot(Object(Closure))\n#7 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php(92): Nexus\\Core\\Components\\Screen::render(Array, Array)\n#8 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(540): Nexus\\Admin\\Componentes\\Editor::render(Array)\n#9 C:\\xampp\\htdocs\\nexus\\nx-admin\\Layout.php(65): Nexus\\Admin\\Pages::Nexus\\Admin\\{closure}(Array)\n#10 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(510): Nexus\\Admin\\Componentes\\Layout::render(Array, Object(Closure))\n#11 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(401): Nexus\\Admin\\Pages::renderEditor(Array)\n#12 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(638): Nexus\\Admin\\Pages::render()\n#13 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(202): require('C:\\\\xampp\\\\htdocs...')\n#14 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(360): Nexus\\Core\\Endpoints::Nexus\\Core\\{closure}()\n#15 C:\\xampp\\htdocs\\nexus\\index.php(94): Nexus\\Core\\Endpoints::dispatch('/page/edit/8', 'GET')\n#16 {main}"}
+[19-Jun-2026 14:57:28 America/Sao_Paulo] [2026-06-19T14:57:28-03:00] [ERROR] Class "Nexus\Core\Components\Builder\Widgets\Prepare" not found {"type":"Error","file":"C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Div.php","line":238,"trace":"#0 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Registry.php(87): Nexus\\Core\\Components\\Builder\\Widgets\\Div::prepare(Array)\n#1 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder.php(341): Nexus\\Core\\Components\\Builder\\Widgets\\Registry::normalize(Array)\n#2 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder.php(70): Nexus\\Core\\Components\\Builder::normalizeBlock(Array)\n#3 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor\\sidebar.php(78): Nexus\\Core\\Components\\Builder::document('{\\n    \"version\"...', 'Nova pagina', Array)\n#4 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php(131): Nexus\\Admin\\Componentes\\Editor\\Sidebar::render(Array)\n#5 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(101): Nexus\\Admin\\Componentes\\Editor::Nexus\\Admin\\Componentes\\{closure}()\n#6 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(28): Nexus\\Core\\Components\\Screen::renderSlot(Object(Closure))\n#7 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php(92): Nexus\\Core\\Components\\Screen::render(Array, Array)\n#8 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(540): Nexus\\Admin\\Componentes\\Editor::render(Array)\n#9 C:\\xampp\\htdocs\\nexus\\nx-admin\\Layout.php(65): Nexus\\Admin\\Pages::Nexus\\Admin\\{closure}(Array)\n#10 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(510): Nexus\\Admin\\Componentes\\Layout::render(Array, Object(Closure))\n#11 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(401): Nexus\\Admin\\Pages::renderEditor(Array)\n#12 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(638): Nexus\\Admin\\Pages::render()\n#13 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(202): require('C:\\\\xampp\\\\htdocs...')\n#14 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(360): Nexus\\Core\\Endpoints::Nexus\\Core\\{closure}()\n#15 C:\\xampp\\htdocs\\nexus\\index.php(94): Nexus\\Core\\Endpoints::dispatch('/page/edit/8', 'GET')\n#16 {main}"}
+[19-Jun-2026 23:38:41 America/Sao_Paulo] [2026-06-19T23:38:41-03:00] [ERROR] Class "Nexus\Core\Components\Spacing" not found {"type":"Error","file":"C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Div.php","line":95,"trace":"#0 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Div.php(254): Nexus\\Core\\Components\\Builder\\Widgets\\Div::controls()\n#1 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Registry.php(87): Nexus\\Core\\Components\\Builder\\Widgets\\Div::prepare(Array)\n#2 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder.php(343): Nexus\\Core\\Components\\Builder\\Widgets\\Registry::normalize(Array)\n#3 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder.php(72): Nexus\\Core\\Components\\Builder::normalizeBlock(Array)\n#4 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor\\sidebar.php(78): Nexus\\Core\\Components\\Builder::document('{\\n    \"version\"...', 'Nova pagina', Array)\n#5 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php(131): Nexus\\Admin\\Componentes\\Editor\\Sidebar::render(Array)\n#6 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(101): Nexus\\Admin\\Componentes\\Editor::Nexus\\Admin\\Componentes\\{closure}()\n#7 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(28): Nexus\\Core\\Components\\Screen::renderSlot(Object(Closure))\n#8 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php(92): Nexus\\Core\\Components\\Screen::render(Array, Array)\n#9 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(540): Nexus\\Admin\\Componentes\\Editor::render(Array)\n#10 C:\\xampp\\htdocs\\nexus\\nx-admin\\Layout.php(65): Nexus\\Admin\\Pages::Nexus\\Admin\\{closure}(Array)\n#11 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(510): Nexus\\Admin\\Componentes\\Layout::render(Array, Object(Closure))\n#12 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(401): Nexus\\Admin\\Pages::renderEditor(Array)\n#13 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(638): Nexus\\Admin\\Pages::render()\n#14 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(202): require('C:\\\\xampp\\\\htdocs...')\n#15 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(360): Nexus\\Core\\Endpoints::Nexus\\Core\\{closure}()\n#16 C:\\xampp\\htdocs\\nexus\\index.php(95): Nexus\\Core\\Endpoints::dispatch('/page/edit/8', 'GET')\n#17 {main}"}
+[20-Jun-2026 08:23:54 America/Sao_Paulo] [2026-06-20T08:23:54-03:00] [WARNING] session_start(): Session cannot be started after headers have already been sent {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-core\\init.php","line":168}
+[20-Jun-2026 08:54:04 America/Sao_Paulo] [2026-06-20T08:54:04-03:00] [ERROR] Class "Nexus\Core\Components\Builder\Widgets\Background" not found {"type":"Error","file":"C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Div.php","line":93,"trace":"#0 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Div.php(253): Nexus\\Core\\Components\\Builder\\Widgets\\Div::controls()\n#1 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder\\Widgets\\Registry.php(87): Nexus\\Core\\Components\\Builder\\Widgets\\Div::prepare(Array)\n#2 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder.php(343): Nexus\\Core\\Components\\Builder\\Widgets\\Registry::normalize(Array)\n#3 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Builder.php(72): Nexus\\Core\\Components\\Builder::normalizeBlock(Array)\n#4 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor\\sidebar.php(78): Nexus\\Core\\Components\\Builder::document('{\\n    \"version\"...', 'Nova pagina', Array)\n#5 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php(131): Nexus\\Admin\\Componentes\\Editor\\Sidebar::render(Array)\n#6 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(101): Nexus\\Admin\\Componentes\\Editor::Nexus\\Admin\\Componentes\\{closure}()\n#7 C:\\xampp\\htdocs\\nexus\\nx-core\\Components\\Screen.php(28): Nexus\\Core\\Components\\Screen::renderSlot(Object(Closure))\n#8 C:\\xampp\\htdocs\\nexus\\nx-admin\\componentes\\editor.php(92): Nexus\\Core\\Components\\Screen::render(Array, Array)\n#9 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(540): Nexus\\Admin\\Componentes\\Editor::render(Array)\n#10 C:\\xampp\\htdocs\\nexus\\nx-admin\\Layout.php(65): Nexus\\Admin\\Pages::Nexus\\Admin\\{closure}(Array)\n#11 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(510): Nexus\\Admin\\Componentes\\Layout::render(Array, Object(Closure))\n#12 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(401): Nexus\\Admin\\Pages::renderEditor(Array)\n#13 C:\\xampp\\htdocs\\nexus\\nx-admin\\pages.php(638): Nexus\\Admin\\Pages::render()\n#14 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(202): require('C:\\\\xampp\\\\htdocs...')\n#15 C:\\xampp\\htdocs\\nexus\\nx-core\\Endpoints.php(360): Nexus\\Core\\Endpoints::Nexus\\Core\\{closure}()\n#16 C:\\xampp\\htdocs\\nexus\\index.php(96): Nexus\\Core\\Endpoints::dispatch('/page/edit/8', 'GET')\n#17 {main}"}
+[21-Jun-2026 12:03:29 America/Sao_Paulo] [2026-06-21T12:03:29-03:00] [WARNING] session_start(): Session cannot be started after headers have already been sent {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-core\\init.php","line":168}
+[21-Jun-2026 12:03:46 America/Sao_Paulo] [2026-06-21T12:03:46-03:00] [WARNING] session_start(): Session cannot be started after headers have already been sent {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-core\\init.php","line":168}
+[21-Jun-2026 12:08:42 America/Sao_Paulo] [2026-06-21T12:08:42-03:00] [WARNING] session_start(): Session cannot be started after headers have already been sent {"severity":2,"file":"C:\\xampp\\htdocs\\nexus\\nx-core\\init.php","line":168}

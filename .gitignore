@@ -1,0 +1,6 @@
+/n-user/uploads/*
+!/n-user/uploads/.gitkeep
+!/n-user/uploads/2026/
+!/n-user/uploads/2026/.gitkeep
+!/n-user/uploads/2026/06/
+!/n-user/uploads/2026/06/.gitkeep
